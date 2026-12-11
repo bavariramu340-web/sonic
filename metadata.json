@@ -1,0 +1,6 @@
+{
+  "name": "AURASONIC",
+  "description": "AURASONIC smart home theatre music controller with voice commands, Bath Mode, YouTube playlist playback, AI DJ equalizer, and lock-screen controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

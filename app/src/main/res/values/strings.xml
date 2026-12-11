@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">AURASONIC</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_playlists">Playlists</string>
+    <string name="nav_now_playing">Now Playing</string>
+    <string name="nav_commands">Commands</string>
+    <string name="nav_settings">Settings</string>
+    <string name="bath_mode">Bath Mode</string>
+    <string name="exit_bath_mode">Exit Bath Mode</string>
+    <string name="fullscreen_mode">Full Screen</string>
+    <string name="exit_fullscreen">Exit Full Screen</string>
+    <string name="voice_tap_to_speak">Tap Mic to Speak</string>
+    <string name="voice_listening">Listening for command…</string>
+    <string name="open_in_youtube">Open in YouTube</string>
+    <string name="bluetooth_settings">Bluetooth Settings</string>
+    <string name="cast_settings">Cast &amp; Display</string>
+    <string name="audio_output_panel">Audio Output</string>
+</resources>
